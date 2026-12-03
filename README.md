@@ -8,4 +8,4 @@ This repository will serve as the project folder for the final project for the a
 Students:
 - Nicolás Landa
 - Ximena Pérez
-- Luis Fernando Bolaños
+- Luis Fernando Valdez
