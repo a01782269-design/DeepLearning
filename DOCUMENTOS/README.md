@@ -1,4 +1,4 @@
-Every piece of the work is inside the repo for easier Access:
+## Every piece of the project is inside the repo for easier Access:
 
 Code: 
 https://github.com/a01782269-design/DeepLearning
